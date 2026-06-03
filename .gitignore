@@ -1,0 +1,18 @@
+# Never commit credentials
+api.creds
+*.creds
+
+# Internal notes / build artifacts
+plan.md
+.waylog/
+
+# Editor / OS noise
+*~
+*.swp
+.DS_Store
+Thumbs.db
+
+# Temporary / test output
+*.tmp
+*.log
+leases*.json
